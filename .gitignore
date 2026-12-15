@@ -1,0 +1,34 @@
+
+# R and RStudio temporary files
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+
+# Local renv libraries and cache
+renv/library/
+renv/staging/
+renv/cache/
+
+# Original and processed datasets
+data/raw/*
+data/processed/*
+
+# Generated results
+results/*
+
+# Preserve directory placeholders
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+!results/.gitkeep
+
+# Environment variables and credentials
+.Renviron
+.env
+.env.*
+!.env.example
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
